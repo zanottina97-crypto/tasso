@@ -1,0 +1,6 @@
+{
+  "name": "Tasso Poker Club",
+  "description": "Circolo privato di Texas Hold'em ad Azzano San Paolo, Bergamo. Eleganza, misura e serate tra amici al tavolo verde.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

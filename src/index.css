@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-emerald-deep: #071710;
+  --color-emerald-card: #0C2318;
+  --color-emerald-surface: #112D20;
+  --color-gold: #D4AF76;
+  --color-gold-bright: #E5C694;
+  --color-ivory: #F4EFE6;
+  --color-stone: #B8C2BA;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #071710;
+    color: #F4EFE6;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
