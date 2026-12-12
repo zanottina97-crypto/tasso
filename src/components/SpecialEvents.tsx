@@ -3,7 +3,7 @@ import { CalendarDays, Maximize2, MessageCircle, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 
 const EAGLE_LOGO = '/assets/tasso-eagle-logo.png';
-const CLUB_PHONE_E164 = '393335288778';
+const CLUB_PHONE_E164 = '393355288778';
 
 interface SpecialEventItem {
   id: string;
